@@ -1,0 +1,10 @@
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\bin\Debug\netstandard2.1\FrontierDispatch.Core.deps.json
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\bin\Debug\netstandard2.1\FrontierDispatch.Core.dll
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\bin\Debug\netstandard2.1\FrontierDispatch.Core.pdb
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.AssemblyInfoInputs.cache
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.AssemblyInfo.cs
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.csproj.CoreCompileInputs.cache
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.sourcelink.json
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.dll
+D:\Frontier-Dispatch\Standalone\src\FrontierDispatch.Core\obj\Debug\netstandard2.1\FrontierDispatch.Core.pdb

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FrontierDispatch.App/1.0.0": {
+        "dependencies": {
+          "FrontierDispatch.Core": "1.0.0"
+        },
+        "runtime": {
+          "FrontierDispatch.App.dll": {}
+        }
+      },
+      "FrontierDispatch.Core/1.0.0": {
+        "runtime": {
+          "FrontierDispatch.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FrontierDispatch.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FrontierDispatch.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
