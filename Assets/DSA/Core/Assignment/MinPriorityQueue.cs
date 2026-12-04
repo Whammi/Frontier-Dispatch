@@ -10,13 +10,10 @@ namespace FrontierDispatch.Core
     ///
     /// Items with lower integer priority values should be returned before
     /// items with higher priority values.
-    ///
-    /// This class is intentionally incomplete in the assignment starter.
     /// </summary>
     public sealed class MinPriorityQueue<T>
     {
-        // The list stores the physical representation of the binary heap.
-        // Your implementation is responsible for preserving the min-heap invariant.
+        // Array-backed binary min-heap where the root at index 0 always holds the minimum priority
         private readonly List<Entry> _heap = new List<Entry>();
 
         /// <summary>
@@ -30,8 +27,9 @@ namespace FrontierDispatch.Core
         /// </summary>
         public void Enqueue(T item, int priority)
         {
-            // TODO: insert the new entry and restore the min-heap invariant.
-            throw new NotImplementedException();
+            // Append to the end and bubble up to restore the min-heap property
+            _heap.Add(new Entry(item, priority));
+            SiftUp(_heap.Count - 1);
         }
 
         /// <summary>
@@ -42,8 +40,10 @@ namespace FrontierDispatch.Core
         /// </exception>
         public T Peek()
         {
-            // TODO: return the current minimum without changing the queue.
-            throw new NotImplementedException();
+            if (_heap.Count == 0)
+                throw new InvalidOperationException("Queue is empty");
+
+            return _heap[0].Item;
         }
 
         /// <summary>
@@ -54,8 +54,73 @@ namespace FrontierDispatch.Core
         /// </exception>
         public T Dequeue()
         {
-            // TODO: remove the minimum item and restore the min-heap invariant.
-            throw new NotImplementedException();
+            if (_heap.Count == 0)
+                throw new InvalidOperationException("Queue is empty");
+
+            var root = _heap[0];
+
+            // Move the last element to the root and remove the old root from the end
+            Swap(0, _heap.Count - 1);
+            _heap.RemoveAt(_heap.Count - 1);
+
+            // Push the new root down until the min-heap invariant is restored
+            if (_heap.Count > 0)
+                SiftDown(0);
+
+            return root.Item;
+        }
+
+        private static int ParentIndex(int index) => (index - 1) / 2;
+
+        private static int LeftChildIndex(int index) => 2 * index + 1;
+
+        private static int RightChildIndex(int index) => 2 * index + 2;
+
+        // Moves an element up the tree while its priority is smaller than its parent's
+        private void SiftUp(int index)
+        {
+            while (index > 0)
+            {
+                var parentIndex = ParentIndex(index);
+
+                if (_heap[index].Priority >= _heap[parentIndex].Priority)
+                    break;
+
+                Swap(index, parentIndex);
+                index = parentIndex;
+            }
+        }
+
+        // Moves an element down the tree by swapping with its smallest child until valid
+        private void SiftDown(int index)
+        {
+            while (true)
+            {
+                var leftChildIndex = LeftChildIndex(index);
+                var rightChildIndex = RightChildIndex(index);
+                var smallestIndex = index;
+
+                // Find the smallest priority among the current node and its existing children
+                if (leftChildIndex < _heap.Count && _heap[leftChildIndex].Priority < _heap[smallestIndex].Priority)
+                    smallestIndex = leftChildIndex;
+
+                if (rightChildIndex < _heap.Count && _heap[rightChildIndex].Priority < _heap[smallestIndex].Priority)
+                    smallestIndex = rightChildIndex;
+
+                // Stop if the current node is already smaller than both children
+                if (smallestIndex == index)
+                    break;
+
+                Swap(index, smallestIndex);
+                index = smallestIndex;
+            }
+        }
+
+        private void Swap(int a, int b)
+        {
+            Entry temp = _heap[a];
+            _heap[a] = _heap[b];
+            _heap[b] = temp;
         }
 
         /// <summary>

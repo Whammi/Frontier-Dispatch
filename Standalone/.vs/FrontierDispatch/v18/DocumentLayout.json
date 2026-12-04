@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Frontier-Dispatch\\Standalone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17A53021-693E-41F1-925A-385DE1B044AB}|src\\FrontierDispatch.App\\FrontierDispatch.App.csproj|d:\\frontier-dispatch\\standalone\\src\\frontierdispatch.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17A53021-693E-41F1-925A-385DE1B044AB}|src\\FrontierDispatch.App\\FrontierDispatch.App.csproj|solutionrelative:src\\frontierdispatch.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA0273B-EC08-4162-BC45-6F820720A5B9}|src\\FrontierDispatch.Core\\FrontierDispatch.Core.csproj|d:\\frontier-dispatch\\assets\\dsa\\core\\worldqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{386A743E-CC18-4F75-9F63-3353DC6DF0BD}|tests\\FrontierDispatch.Tests\\FrontierDispatch.Tests.csproj|d:\\frontier-dispatch\\standalone\\tests\\frontierdispatch.tests\\assignmentstartertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{386A743E-CC18-4F75-9F63-3353DC6DF0BD}|tests\\FrontierDispatch.Tests\\FrontierDispatch.Tests.csproj|solutionrelative:tests\\frontierdispatch.tests\\assignmentstartertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA0273B-EC08-4162-BC45-6F820720A5B9}|src\\FrontierDispatch.Core\\FrontierDispatch.Core.csproj|d:\\frontier-dispatch\\assets\\dsa\\core\\assignment\\reachabilityquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA0273B-EC08-4162-BC45-6F820720A5B9}|src\\FrontierDispatch.Core\\FrontierDispatch.Core.csproj|d:\\frontier-dispatch\\assets\\dsa\\core\\assignment\\dijkstraroutefinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA0273B-EC08-4162-BC45-6F820720A5B9}|src\\FrontierDispatch.Core\\FrontierDispatch.Core.csproj|d:\\frontier-dispatch\\assets\\dsa\\core\\worlddatasetfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA0273B-EC08-4162-BC45-6F820720A5B9}|src\\FrontierDispatch.Core\\FrontierDispatch.Core.csproj|d:\\frontier-dispatch\\assets\\dsa\\core\\assignment\\minpriorityqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Standalone\\src\\FrontierDispatch.App\\Program.cs",
+              "RelativeDocumentMoniker": "src\\FrontierDispatch.App\\Program.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Standalone\\src\\FrontierDispatch.App\\Program.cs",
+              "RelativeToolTip": "src\\FrontierDispatch.App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T20:09:12.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WorldDatasetFactory.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\WorldDatasetFactory.cs",
+              "RelativeDocumentMoniker": "..\\Assets\\DSA\\Core\\WorldDatasetFactory.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\WorldDatasetFactory.cs",
+              "RelativeToolTip": "..\\Assets\\DSA\\Core\\WorldDatasetFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:37:05.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorldQueries.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\WorldQueries.cs",
+              "RelativeDocumentMoniker": "..\\Assets\\DSA\\Core\\WorldQueries.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\WorldQueries.cs",
+              "RelativeToolTip": "..\\Assets\\DSA\\Core\\WorldQueries.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:29:43.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssignmentStarterTests.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Standalone\\tests\\FrontierDispatch.Tests\\AssignmentStarterTests.cs",
+              "RelativeDocumentMoniker": "tests\\FrontierDispatch.Tests\\AssignmentStarterTests.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Standalone\\tests\\FrontierDispatch.Tests\\AssignmentStarterTests.cs",
+              "RelativeToolTip": "tests\\FrontierDispatch.Tests\\AssignmentStarterTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:18:00.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReachabilityQuery.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\Assignment\\ReachabilityQuery.cs",
+              "RelativeDocumentMoniker": "..\\Assets\\DSA\\Core\\Assignment\\ReachabilityQuery.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\Assignment\\ReachabilityQuery.cs",
+              "RelativeToolTip": "..\\Assets\\DSA\\Core\\Assignment\\ReachabilityQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:04:49.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DijkstraRouteFinder.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\Assignment\\DijkstraRouteFinder.cs",
+              "RelativeDocumentMoniker": "..\\Assets\\DSA\\Core\\Assignment\\DijkstraRouteFinder.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\Assignment\\DijkstraRouteFinder.cs",
+              "RelativeToolTip": "..\\Assets\\DSA\\Core\\Assignment\\DijkstraRouteFinder.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwD8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:04:47.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MinPriorityQueue.cs",
+              "DocumentMoniker": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\Assignment\\MinPriorityQueue.cs",
+              "RelativeDocumentMoniker": "..\\Assets\\DSA\\Core\\Assignment\\MinPriorityQueue.cs",
+              "ToolTip": "D:\\Frontier-Dispatch\\Assets\\DSA\\Core\\Assignment\\MinPriorityQueue.cs",
+              "RelativeToolTip": "..\\Assets\\DSA\\Core\\Assignment\\MinPriorityQueue.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAUwIkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:04:43.534Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -13,20 +13,23 @@ namespace FrontierDispatch.Core
     /// for one goal, the query determines the cheapest known cost to every
     /// location that fits within the supplied budget.
     ///
-    /// This class is intentionally incomplete in the assignment starter.
-    ///
     /// What do we mean by "query"? In this context, a query is simply a one-time search for information.
     /// </summary>
     public sealed class ReachabilityQuery
     {
-        private readonly WorldData _world;
+        private readonly WorldQueries _worldQueries;
 
         /// <summary>
         /// Creates a reachability query operating on the supplied world.
         /// </summary>
         public ReachabilityQuery(WorldData world)
         {
-            _world = world ?? throw new ArgumentNullException(nameof(world));
+            _worldQueries = new WorldQueries(world);
+        }
+
+        public ReachabilityQuery(WorldQueries worldQueries)
+        {
+            _worldQueries = worldQueries ?? throw new ArgumentNullException(nameof(worldQueries));
         }
 
         /// <summary>
@@ -38,8 +41,39 @@ namespace FrontierDispatch.Core
         /// </summary>
         public IReadOnlyDictionary<int, int> FindReachable(int startLocationId, int maxTravelCost)
         {
-            // TODO: adapt shortest-path reasoning to the travel-cost budget.
-            throw new NotImplementedException();
+            var bestCost = new Dictionary<int, int>();
+            var frontier = new MinPriorityQueue<(int Id, int Cost)>();
+
+            bestCost[startLocationId] = 0;
+            frontier.Enqueue((startLocationId, 0), 0);
+
+            while (frontier.Count > 0)
+            {
+                var node = frontier.Dequeue();
+
+                var current = node.Id;
+                var priority = node.Cost;
+
+                if (priority > bestCost[current])
+                    continue;
+
+                foreach (Connection connection in _worldQueries.FindOutgoingConnections(current))
+                {
+                    var candidate = bestCost[current] + connection.TravelCost;
+
+                    if (!bestCost.ContainsKey(connection.ToLocationId) || candidate < bestCost[connection.ToLocationId])
+                    {
+                        if (candidate <= maxTravelCost)
+                        {
+                            bestCost[connection.ToLocationId] = candidate;
+                            frontier.Enqueue((connection.ToLocationId, candidate), candidate);
+                        }
+                    }
+                }
+
+            }
+
+            return bestCost;
         }
     }
 }
